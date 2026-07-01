@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Регистрация — Корочки.есть</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">Корочки.есть</a>
+      <nav class="nav">
+        <a href="index.html">Главная</a>
+        <a href="register.html" class="active">Регистрация</a>
+        <a href="login.html">Вход</a>
+        <a href="zayav.html">Заявки</a>
+        <a href="newzayav.html">Новая заявка</a>
+        <a href="admin.html">Админ</a>
+        <a href="#" id="logoutLink" style="display:none;">Выйти</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="section form-section">
+    <div class="container">
+      <div class="form-card">
+        <h2>Регистрация</h2>
+        <p class="form-desc">Заполните все поля для создания аккаунта</p>
+        <div id="regError" class="error-msg" style="display:none;"></div>
+        <form id="registerForm">
+          <div class="field">
+            <label>Логин</label>
+            <input type="text" id="regLogin" placeholder="user123">
+            <span class="hint">Латиница и цифры, не менее 6 символов</span>
+          </div>
+          <div class="field">
+            <label>Пароль</label>
+            <input type="password" id="regPassword" placeholder="......">
+            <span class="hint">Не менее 8 символов</span>
+          </div>
+          <div class="field">
+            <label>ФИО</label>
+            <input type="text" id="regFio" placeholder="Иванов Иван Иванович">
+            <span class="hint">Только кириллица</span>
+          </div>
+          <div class="field">
+            <label>Телефон</label>
+            <input type="tel" id="regPhone" placeholder="8(999)123-45-67">
+            <span class="hint">Формат: 8(XXX)XXX-XX-XX</span>
+          </div>
+          <div class="field">
+            <label>Email</label>
+            <input type="email" id="regEmail" placeholder="ivanov@mail.ru">
+            <span class="hint">Введите корректный email</span>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Зарегистрироваться</button>
+          <p class="form-link">Уже есть аккаунт? <a href="login.html">Войти</a></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-desc">Портал для записи на онлайн-курсы дополнительного профессионального образования.</p>
+      <div class="bottom">
+        <span>2026 Корочки.есть</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

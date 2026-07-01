@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Мои заявки — Корочки.есть</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">Корочки.есть</a>
+      <nav class="nav">
+        <a href="index.html">Главная</a>
+        <a href="register.html">Регистрация</a>
+        <a href="login.html">Вход</a>
+        <a href="zayav.html" class="active">Заявки</a>
+        <a href="newzayav.html">Новая заявка</a>
+        <a href="admin.html">Админ</a>
+        <a href="#" id="logoutLink" style="display:none;">Выйти</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="page-header">
+        <span class="eyebrow">Личный кабинет</span>
+        <h2 class="section-title">Мои заявки</h2>
+        <a href="newzayav.html" class="btn btn-primary">Новая заявка</a>
+      </div>
+
+      <div id="zayavList" class="zayav-list">
+        <!-- Заявки будут вставлены из script.js -->
+      </div>
+
+      <div class="review-section">
+        <h3>Оставить отзыв</h3>
+        <form id="reviewForm">
+          <div class="field">
+            <textarea id="reviewText" rows="3" placeholder="Напишите ваш отзыв о качестве образовательных услуг..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Отправить отзыв</button>
+        </form>
+        <div id="reviewSuccess" class="success-msg" style="display:none;"></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+  
+      <p class="footer-desc">Портал для записи на онлайн-курсы дополнительного профессионального образования.</p>
+      <div class="bottom">
+        <span>2026 Корочки.есть</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

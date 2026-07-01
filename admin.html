@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Админ-панель — Корочки.есть</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo">Корочки.есть</a>
+      <nav class="nav">
+        <a href="index.html">Главная</a>
+        <a href="register.html">Регистрация</a>
+        <a href="login.html">Вход</a>
+        <a href="zayav.html">Заявки</a>
+        <a href="newzayav.html">Новая заявка</a>
+        <a href="admin.html" class="active">Админ</a>
+        <a href="#" id="logoutLink" style="display:none;">Выйти</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <span class="eyebrow">Администрирование</span>
+      <h2 class="section-title">Панель администратора</h2>
+
+      <!-- Блок входа -->
+      <div id="adminLoginBlock" style="max-width:400px;margin-bottom:32px;">
+        <h3 style="font-family:var(--font-body);font-size:18px;margin-bottom:16px;">Вход в админ-панель</h3>
+        <form id="adminLoginForm">
+          <div class="field">
+            <label>Логин администратора</label>
+            <input type="text" id="adminUser" placeholder="Admin">
+          </div>
+          <div class="field">
+            <label>Пароль</label>
+            <input type="password" id="adminPass" placeholder="........">
+          </div>
+          <div id="adminLoginError" class="error-msg" style="display:none;">Неверный логин или пароль. Используйте Admin / KorokNET</div>
+          <button type="submit" class="btn btn-primary">Войти</button>
+        </form>
+      </div>
+
+      <!-- Панель администратора -->
+      <div id="adminPanel" style="display:none;">
+        <div class="admin-header">
+          <span style="color:var(--muted);">Все заявки пользователей</span>
+          <button class="btn btn-outline" onclick="adminLogout()">Выйти</button>
+        </div>
+
+        <table class="admin-table">
+          <thead>
+            <tr>
+              <th>Курс</th>
+              <th>Дата начала</th>
+              <th>Способ оплаты</th>
+              <th>Статус</th>
+              <th>Действие</th>
+            </tr>
+          </thead>
+          <tbody id="adminTableBody">
+            <!-- Заполняется из script.js -->
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Отзывы -->
+      <div id="reviewsContainer" style="margin-top:40px;">
+        <!-- Отзывы из script.js -->
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-desc">Портал для записи на онлайн-курсы дополнительного профессионального образования.</p>
+      <div class="bottom">
+        <span>2026 Корочки.есть</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
